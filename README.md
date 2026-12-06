@@ -5,7 +5,7 @@
 <br>
 
 <a href="https://github.com/juninhopedreirochernobill-a11y/wii-mobile/releases/latest">
-  <img alt="Baixar APK" src="https://img.shields.io/badge/⬇_BAIXAR_APK-FFC400?style=for-the-badge&logo=android&logoColor=0B1730&labelColor=FFC400&color=FFC400">
+  <img alt="Baixar APK" src="https://img.shields.io/badge/BAIXAR_APK-FFC400?style=for-the-badge&logo=android&logoColor=0B1730&labelColor=FFC400&color=FFC400">
 </a>
 <a href="https://github.com/juninhopedreirochernobill-a11y/wii-mobile/releases">
   <img alt="Versão" src="https://img.shields.io/github/v/release/juninhopedreirochernobill-a11y/wii-mobile?style=for-the-badge&label=vers%C3%A3o&labelColor=0B1730&color=FFC400">
