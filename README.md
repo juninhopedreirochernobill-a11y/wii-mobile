@@ -1,14 +1,14 @@
 ﻿<div align="center">
 
-<img src="docs/banner.svg" alt="Wii Mobile â€” seu jogo de Wii, direto no celular" width="100%">
+<img src="docs/banner.svg" alt="Wii Mobile — seu jogo de Wii, direto no celular" width="100%">
 
 <br>
 
 <a href="https://github.com/juninhopedreirochernobill-a11y/wii-mobile/releases/latest">
-  <img alt="Baixar APK" src="https://img.shields.io/badge/â¬‡_BAIXAR_APK-FFC400?style=for-the-badge&logo=android&logoColor=0B1730&labelColor=FFC400&color=FFC400">
+  <img alt="Baixar APK" src="https://img.shields.io/badge/⬇_BAIXAR_APK-FFC400?style=for-the-badge&logo=android&logoColor=0B1730&labelColor=FFC400&color=FFC400">
 </a>
 <a href="https://github.com/juninhopedreirochernobill-a11y/wii-mobile/releases">
-  <img alt="VersÃ£o" src="https://img.shields.io/github/v/release/juninhopedreirochernobill-a11y/wii-mobile?style=for-the-badge&label=vers%C3%A3o&labelColor=0B1730&color=FFC400">
+  <img alt="Versão" src="https://img.shields.io/github/v/release/juninhopedreirochernobill-a11y/wii-mobile?style=for-the-badge&label=vers%C3%A3o&labelColor=0B1730&color=FFC400">
 </a>
 
 <img alt="Android 7+" src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=0B1730">
@@ -17,76 +17,76 @@
 
 <br><br>
 
-**Um lanÃ§ador Android em portuguÃªs para jogar seus backups de Wii com o Dolphin.**<br>
-Escolha a pasta do jogo, toque em **JOGAR** e ajuste os grÃ¡ficos sem sair da tela inicial.
+**Um lançador Android em português para jogar seus backups de Wii com o Dolphin.**<br>
+Escolha a pasta do jogo, toque em **JOGAR** e ajuste os gráficos sem sair da tela inicial.
 
 </div>
 
 ---
 
-## âœ¨ O que Ã©
+## ✨ O que é
 
-O **Wii Mobile** Ã© um fork do [Dolphin Emulator](https://github.com/dolphin-emu/dolphin) com uma tela inicial feita para quem sÃ³ quer jogar: sem menus complicados, sem configurar controle no primeiro uso.
+O **Wii Mobile** é um fork do [Dolphin Emulator](https://github.com/dolphin-emu/dolphin) com uma tela inicial feita para quem só quer jogar: sem menus complicados, sem configurar controle no primeiro uso.
 
-O app **nÃ£o inclui nenhum jogo**. Ele lÃª o arquivo `.rvz`, `.iso`, `.wbfs` ou `.gcm` que vocÃª jÃ¡ possui, direto da pasta escolhida no celular â€” nada Ã© copiado e o jogo nÃ£o sai do seu armazenamento.
+O app **não inclui nenhum jogo**. Ele lê o arquivo `.rvz`, `.iso`, `.wbfs` ou `.gcm` que você já possui, direto da pasta escolhida no celular — nada é copiado e o jogo não sai do seu armazenamento.
 
-> ðŸŽ® Feito pensando em **LEGO Batman 2: DC Super Heroes (Wii)**, mas funciona com outros jogos de Wii e GameCube compatÃ­veis com o Dolphin.
+> 🎮 Feito pensando em **LEGO Batman 2: DC Super Heroes (Wii)**, mas funciona com outros jogos de Wii e GameCube compatíveis com o Dolphin.
 
-## ðŸš€ Recursos
+## 🚀 Recursos
 
-- ðŸ“‚ **SeleÃ§Ã£o de pasta via SAF** â€” escolha uma vez, a permissÃ£o fica salva.
-- ðŸ”Ž **DetecÃ§Ã£o automÃ¡tica** de jogos na pasta e subpastas, com tÃ­tulo, ID e tamanho.
-- â–¶ï¸ **BotÃ£o JOGAR** logo abaixo da biblioteca.
-- ðŸŽ›ï¸ **Ajustes grÃ¡ficos na tela inicial**: renderizador, resoluÃ§Ã£o, proporÃ§Ã£o, MSAA, shaders, VSync, widescreen e FPS.
-- ðŸ•¹ï¸ **Controles de toque jÃ¡ configurados** para Wii Remote + Nunchuk.
-- ðŸ‡§ðŸ‡· **Interface em portuguÃªs**, tema escuro e layout adaptÃ¡vel.
-- ðŸ“´ **Sem anÃºncios, sem contas, sem telemetria adicional.**
+- 📂 **Seleção de pasta via SAF** — escolha uma vez, a permissão fica salva.
+- 🔎 **Detecção automática** de jogos na pasta e subpastas, com título, ID e tamanho.
+- ▶️ **Botão JOGAR** logo abaixo da biblioteca.
+- 🎛️ **Ajustes gráficos na tela inicial**: renderizador, resolução, proporção, MSAA, shaders, VSync, widescreen e FPS.
+- 🕹️ **Controles de toque já configurados** para Wii Remote + Nunchuk.
+- 🇧🇷 **Interface em português**, tema escuro e layout adaptável.
+- 📴 **Sem anúncios, sem contas, sem telemetria adicional.**
 
-## ðŸ“² Como jogar
+## 📲 Como jogar
 
-1. **Instale o APK** disponÃ­vel na aba [Releases](https://github.com/juninhopedreirochernobill-a11y/wii-mobile/releases/latest).
-2. **Extraia o ZIP do jogo** no celular. VocÃª deve ficar com um arquivo terminado em `.rvz` (ou `.iso`/`.wbfs`).
+1. **Instale o APK** disponível na aba [Releases](https://github.com/juninhopedreirochernobill-a11y/wii-mobile/releases/latest).
+2. **Extraia o ZIP do jogo** no celular. Você deve ficar com um arquivo terminado em `.rvz` (ou `.iso`/`.wbfs`).
 3. Abra o **Wii Mobile** e toque em **Selecionar pasta do jogo**.
-4. Escolha a pasta onde o arquivo do jogo estÃ¡.
-5. Confira o jogo encontrado, ajuste os grÃ¡ficos se quiser e toque em **JOGAR**.
+4. Escolha a pasta onde o arquivo do jogo está.
+5. Confira o jogo encontrado, ajuste os gráficos se quiser e toque em **JOGAR**.
 
-A pasta fica salva. Nas prÃ³ximas vezes, basta abrir o app e tocar em **JOGAR**. Para trocar de jogo, use **Trocar pasta do jogo**.
+A pasta fica salva. Nas próximas vezes, basta abrir o app e tocar em **JOGAR**. Para trocar de jogo, use **Trocar pasta do jogo**.
 
-## ðŸŽ›ï¸ ConfiguraÃ§Ãµes grÃ¡ficas
+## 🎛️ Configurações gráficas
 
-| OpÃ§Ã£o | PadrÃ£o | Dica |
+| Opção | Padrão | Dica |
 |---|---|---|
-| Renderizador | OpenGL | Vulkan pode ser mais rÃ¡pido em alguns aparelhos, mas Ã© mais instÃ¡vel |
-| ResoluÃ§Ã£o interna | **1x** | 2x/3x/4x sÃ³ para celulares potentes |
-| ProporÃ§Ã£o | AutomÃ¡tica | 16:9 forÃ§ado tambÃ©m funciona bem |
+| Renderizador | OpenGL | Vulkan pode ser mais rápido em alguns aparelhos, mas é mais instável |
+| Resolução interna | **1x** | 2x/3x/4x só para celulares potentes |
+| Proporção | Automática | 16:9 forçado também funciona bem |
 | MSAA | Desligado | Custa muito desempenho |
-| Shaders | HÃ­brido | "Especializado" Ã© mais leve, mas trava na primeira vez de cada efeito |
+| Shaders | Híbrido | "Especializado" é mais leve, mas trava na primeira vez de cada efeito |
 | VSync | Desligado | |
 | Hack widescreen | Desligado | Pode esticar a imagem em alguns jogos |
 | Mostrar FPS | Ligado | Ajuda a acompanhar o desempenho |
 | Controles de toque | Ligado | Wii Remote + Nunchuk |
 
-As configuraÃ§Ãµes sÃ£o aplicadas **antes** de iniciar o jogo. O link **ConfiguraÃ§Ãµes avanÃ§adas do Dolphin** abre a interface original do emulador para Ã¡udio, controles, sobreposiÃ§Ã£o e outros ajustes.
+As configurações são aplicadas **antes** de iniciar o jogo. O link **Configurações avançadas do Dolphin** abre a interface original do emulador para áudio, controles, sobreposição e outros ajustes.
 
-## âš¡ Desempenho
+## ⚡ Desempenho
 
-LEGO Batman 2 Ã© um jogo relativamente pesado para emulaÃ§Ã£o em celular:
+LEGO Batman 2 é um jogo relativamente pesado para emulação em celular:
 
-- **Celular intermediÃ¡rio:** pode ficar abaixo de 30 FPS, principalmente em fases abertas.
+- **Celular intermediário:** pode ficar abaixo de 30 FPS, principalmente em fases abertas.
 - **Snapdragon 8 Gen 1 / 8 Gen 2 / 8 Gen 3 ou equivalente:** tende a rodar bem em 1x.
-- **Se estiver lento:** mantenha 1x, MSAA desligado, shaders hÃ­bridos e teste o Vulkan.
-- Este Ã© um emulador com traduÃ§Ã£o dinÃ¢mica (JIT) â€” **nÃ£o Ã© um port nativo** do jogo. O desempenho depende da CPU e da GPU do aparelho.
+- **Se estiver lento:** mantenha 1x, MSAA desligado, shaders híbridos e teste o Vulkan.
+- Este é um emulador com tradução dinâmica (JIT) — **não é um port nativo** do jogo. O desempenho depende da CPU e da GPU do aparelho.
 
-## ðŸ§© InstalaÃ§Ã£o
+## 🧩 Instalação
 
 - Android **7.0 (API 24)** ou superior.
-- Apenas **arm64-v8a** (praticamente todos os celulares dos Ãºltimos anos).
-- O APK Ã© assinado com chave de **debug** para instalaÃ§Ã£o direta. Se o Android/Play Protect avisar sobre "app desconhecido", isso Ã© esperado em builds sideloaded.
+- Apenas **arm64-v8a** (praticamente todos os celulares dos últimos anos).
+- O APK é assinado com chave de **debug** para instalação direta. Se o Android/Play Protect avisar sobre "app desconhecido", isso é esperado em builds sideloaded.
 - Tamanho aproximado: **20 MB**.
 
-## ðŸ”§ Compilar do cÃ³digo-fonte
+## 🔧 Compilar do código-fonte
 
-PrÃ©-requisitos:
+Pré-requisitos:
 
 - JDK **17+** (testado com 21)
 - Android SDK **35**
@@ -95,7 +95,7 @@ PrÃ©-requisitos:
 
 ```bat
 git clone --recursive https://github.com/juninhopedreirochernobill-a11y/wii-mobile.git
-cd wii-mobile\Source\Android
+cd wii-mobile/Source/Android
 gradlew.bat :app:assembleDebug
 ```
 
@@ -105,47 +105,47 @@ APK gerado em:
 app\build\outputs\apk\debug\app-debug.apk
 ```
 
-> A primeira compilaÃ§Ã£o nativa leva vÃ¡rios minutos e exige submodules inicializados (`git submodule update --init --recursive`).
+> A primeira compilação nativa leva vários minutos e exige submodules inicializados (`git submodule update --init --recursive`).
 
-## ðŸ—‚ï¸ Estrutura
+## 🗂️ Estrutura
 
 ```
 Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/launcher/
-â”œâ”€â”€ LauncherActivity.kt   # tela inicial, seleÃ§Ã£o de pasta, JOGAR e grÃ¡ficos
-â””â”€â”€ GameScanner.kt        # varredura SAF + leitura do cabeÃ§alho do disco
+├── LauncherActivity.kt   # tela inicial, seleção de pasta, JOGAR e gráficos
+└── GameScanner.kt        # varredura SAF + leitura do cabeçalho do disco
 ```
 
-O restante do cÃ³digo Ã© o **Dolphin 2506**, mantendo o pacote Android original (`org.dolphinemu.dolphinemu`) e o `applicationId` `com.wiimobile`.
+O restante do código é o **Dolphin 2506**, mantendo o pacote Android original (`org.dolphinemu.dolphinemu`) e o `applicationId` `com.wiimobile`.
 
-## ðŸ“¦ VersÃµes
+## 📦 Versões
 
-| VersÃ£o | Data | Destaques |
+| Versão | Data | Destaques |
 |---|---|---|
-| **1.0.0** | 06/12/2026 | Primeira versÃ£o: tela inicial, seleÃ§Ã£o de pasta, detecÃ§Ã£o de jogos, JOGAR, ajustes grÃ¡ficos e controles de toque |
+| **1.0.0** | 06/12/2026 | Primeira versão: tela inicial, seleção de pasta, detecção de jogos, JOGAR, ajustes gráficos e controles de toque |
 
 Veja o [CHANGELOG.md](CHANGELOG.md) para os detalhes.
 
-## â“ Perguntas frequentes
+## ❓ Perguntas frequentes
 
-**O jogo vem incluÃ­do?**  
-NÃ£o. O repositÃ³rio e o APK nÃ£o contÃªm nenhum arquivo de jogo. Use apenas backups que vocÃª possui legalmente.
+**O jogo vem incluído?**  
+Não. O repositório e o APK não contêm nenhum arquivo de jogo. Use apenas backups que você possui legalmente.
 
-**Ã‰ um port nativo do LEGO Batman 2?**  
-NÃ£o. Ã‰ o Dolphin rodando o jogo original de Wii via emulaÃ§Ã£o.
+**É um port nativo do LEGO Batman 2?**  
+Não. É o Dolphin rodando o jogo original de Wii via emulação.
 
 **Funciona no meu celular?**  
-Precisa de Android 7+ e arm64. O desempenho varia muito conforme o chip grÃ¡fico.
+Precisa de Android 7+ e arm64. O desempenho varia muito conforme o chip gráfico.
 
-**Por que o antivÃ­rus/Play Protect reclama?**  
-Porque o APK Ã© assinado com chave de debug e instalado fora da Play Store. O cÃ³digo-fonte completo estÃ¡ neste repositÃ³rio.
+**Por que o antivírus/Play Protect reclama?**  
+Porque o APK é assinado com chave de debug e instalado fora da Play Store. O código-fonte completo está neste repositório.
 
-## ðŸ™ CrÃ©ditos e licenÃ§a
+## 🙏 Créditos e licença
 
-- Baseado no **[Dolphin Emulator](https://github.com/dolphin-emu/dolphin)** â€” Copyright Dolphin Emulator Project â€” **GPLv2+**.
-- Este fork tambÃ©m Ã© distribuÃ­do sob **GPLv2+**. Veja [COPYING](COPYING) e a pasta [LICENSES](LICENSES).
+- Baseado no **[Dolphin Emulator](https://github.com/dolphin-emu/dolphin)** — Copyright Dolphin Emulator Project — **GPLv2+**.
+- Este fork também é distribuído sob **GPLv2+**. Veja [COPYING](COPYING) e a pasta [LICENSES](LICENSES).
 - Wii, LEGO Batman 2 e marcas relacionadas pertencem aos seus respectivos donos.
-- Este projeto **nÃ£o Ã© afiliado** Ã  Nintendo, LEGO, Warner Bros. ou ao time do Dolphin.
+- Este projeto **não é afiliado** à Nintendo, LEGO, Warner Bros. ou ao time do Dolphin.
 
 <div align="center">
-<sub>Feito com carinho para quem sÃ³ quer jogar. ðŸŽ®</sub>
+<sub>Feito com carinho para quem só quer jogar. 🎮</sub>
 </div>
