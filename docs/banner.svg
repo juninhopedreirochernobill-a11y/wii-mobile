@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Wii Mobile">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07101F"/>
+      <stop offset="0.55" stop-color="#0B1730"/>
+      <stop offset="1" stop-color="#13294A"/>
+    </linearGradient>
+    <radialGradient id="glowPurple" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6C4BD6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6C4BD6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFC400" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFC400" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD54F"/>
+      <stop offset="1" stop-color="#FFB300"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="420" rx="0" fill="url(#bg)"/>
+  <rect width="1280" height="420" fill="url(#grid)"/>
+  <circle cx="1130" cy="40" r="330" fill="url(#glowPurple)"/>
+  <circle cx="80" cy="430" r="300" fill="url(#glowGold)"/>
+
+  <!-- logo -->
+  <circle cx="92" cy="92" r="32" fill="url(#gold)"/>
+  <path d="M84 76 L110 92 L84 108 Z" fill="#0B1730"/>
+  <circle cx="92" cy="92" r="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+
+  <!-- headline -->
+  <text x="148" y="106" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#EAF2FF" letter-spacing="-1">Wii Mobile</text>
+  <text x="80" y="176" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#9DB3D4">Seu jogo de Wii, direto no celular.</text>
+  <rect x="80" y="200" width="86" height="4" rx="2" fill="url(#gold)"/>
+
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">
+    <rect x="80" y="236" width="128" height="36" rx="18" fill="#12233E" stroke="#2A446B"/>
+    <text x="103" y="259" fill="#E8F0FF">Android 7+</text>
+    <rect x="220" y="236" width="124" height="36" rx="18" fill="#12233E" stroke="#2A446B"/>
+    <text x="243" y="259" fill="#E8F0FF">arm64-v8a</text>
+    <rect x="356" y="236" width="104" height="36" rx="18" fill="#12233E" stroke="#2A446B"/>
+    <text x="379" y="259" fill="#E8F0FF">GPLv2+</text>
+  </g>
+
+  <text x="80" y="330" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#6F86A8">Baseado no Dolphin Emulator</text>
+
+  <!-- phone -->
+  <g transform="translate(930 36) rotate(4)">
+    <rect x="18" y="14" width="238" height="356" rx="36" fill="#000000" opacity="0.35"/>
+    <rect x="0" y="0" width="238" height="356" rx="36" fill="#0A1526" stroke="#2B466E" stroke-width="2"/>
+    <rect x="12" y="14" width="214" height="328" rx="26" fill="#0D1B31"/>
+    <rect x="97" y="24" width="44" height="7" rx="3.5" fill="#1C3050"/>
+
+    <text x="30" y="64" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7E95B7" letter-spacing="1.5">BIBLIOTECA</text>
+    <text x="30" y="90" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#EAF2FF">LEGO Batman 2</text>
+    <text x="30" y="108" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#8FA6C8">S7APWR · 1.76 GB</text>
+
+    <rect x="30" y="126" width="178" height="34" rx="12" fill="#152945"/>
+    <rect x="38" y="136" width="14" height="14" rx="3" fill="#FFC400" opacity="0.85"/>
+    <text x="60" y="147" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#B8C9E2">Escolher pasta</text>
+
+    <rect x="30" y="172" width="178" height="40" rx="14" fill="url(#gold)"/>
+    <path d="M96 185 L112 192 L96 199 Z" fill="#101B2B"/>
+    <text x="120" y="197" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#101B2B">JOGAR</text>
+
+    <rect x="30" y="228" width="178" height="1" fill="#FFFFFF" opacity="0.08"/>
+    <text x="30" y="250" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#7E95B7">RENDERIZADOR</text>
+    <text x="208" y="250" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#EAF2FF">OpenGL</text>
+    <text x="30" y="270" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#7E95B7">RESOLUÇÃO</text>
+    <text x="208" y="270" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#EAF2FF">1x</text>
+    <text x="30" y="290" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#7E95B7">MSAA</text>
+    <text x="208" y="290" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#EAF2FF">Desligado</text>
+
+    <rect x="30" y="309" width="178" height="16" rx="8" fill="#12233E"/>
+    <rect x="30" y="309" width="92" height="16" rx="8" fill="#FFC400" opacity="0.25"/>
+  </g>
+
+  <!-- decorative controller hints -->
+  <g opacity="0.16" fill="none" stroke="#EAF2FF" stroke-width="3">
+    <path d="M760 345 l24 0 m-12 -12 l0 24" stroke-linecap="round"/>
+    <circle cx="836" cy="345" r="9"/>
+  </g>
+</svg>

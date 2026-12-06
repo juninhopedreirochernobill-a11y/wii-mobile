@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launcher_background">#08111F</color>
+    <color name="launcher_surface">#0E1B31</color>
+    <color name="launcher_surface_high">#142641</color>
+    <color name="launcher_accent">#FFC400</color>
+    <color name="launcher_on_accent">#131A27</color>
+    <color name="launcher_text">#E8F0FF</color>
+    <color name="launcher_muted">#8FA6C8</color>
+    <color name="launcher_divider">#1FFFFFFF</color>
+</resources>

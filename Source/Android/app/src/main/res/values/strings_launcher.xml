@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_app_name">Wii Mobile</string>
+    <string name="launcher_tagline">Seu jogo Wii, direto no celular</string>
+    <string name="launcher_library_label">BIBLIOTECA</string>
+    <string name="launcher_pick_folder">Selecionar pasta do jogo</string>
+    <string name="launcher_change_folder">Trocar pasta do jogo</string>
+    <string name="launcher_no_folder">Nenhuma pasta selecionada</string>
+    <string name="launcher_folder_prefix">Pasta: %1$s</string>
+    <string name="launcher_no_game">Nenhum jogo selecionado</string>
+    <string name="launcher_no_game_hint">Escolha a pasta que contém o arquivo .rvz do jogo.</string>
+    <string name="launcher_no_games_found">Nenhum jogo encontrado nessa pasta</string>
+    <string name="launcher_no_games_hint">Selecione a pasta extraída do ZIP. O arquivo do jogo deve terminar em .rvz, .iso ou .wbfs.</string>
+    <string name="launcher_scanning">Procurando jogos…</string>
+    <string name="launcher_game_meta">ID %1$s • %2$s</string>
+    <string name="launcher_game_meta_no_id">%1$s</string>
+    <string name="launcher_play">JOGAR</string>
+    <string name="launcher_preparing">PREPARANDO…</string>
+    <string name="launcher_play_hint">O jogo abre em tela cheia com controles de toque (Wii Remote + Nunchuk).</string>
+    <string name="launcher_graphics_title">CONFIGURAÇÕES GRÁFICAS</string>
+    <string name="launcher_graphics_subtitle">Aplicadas ao iniciar. Comece em 1x para o melhor desempenho.</string>
+    <string name="launcher_backend">Renderizador</string>
+    <string name="launcher_resolution">Resolução interna</string>
+    <string name="launcher_aspect">Proporção da tela</string>
+    <string name="launcher_msaa">Antisserrilhado (MSAA)</string>
+    <string name="launcher_shaders">Compilação de shaders</string>
+    <string name="launcher_vsync">Sincronização vertical (VSync)</string>
+    <string name="launcher_widescreen">Hack widescreen</string>
+    <string name="launcher_show_fps">Mostrar FPS</string>
+    <string name="launcher_touch_controls">Controles de toque (Nunchuk)</string>
+    <string name="launcher_advanced">Configurações avançadas do Dolphin</string>
+    <string name="launcher_credit">Baseado no Dolphin Emulator (GPLv2+). Wii e LEGO Batman 2 pertencem aos seus respectivos donos. O jogo não é incluído neste app.</string>
+    <string name="launcher_folder_error">Não foi possível ler a pasta. Selecione-a novamente.</string>
+    <string name="launcher_game_missing">Selecione a pasta do jogo primeiro.</string>
+    <string name="launcher_launch_error">Não foi possível abrir o jogo: %1$s</string>
+    <string name="launcher_folder_short">Pasta</string>
+</resources>
